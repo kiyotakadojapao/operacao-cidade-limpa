@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 222" role="img">
+<title>Operação Cidade Limpa</title>
+<rect width="900" height="222" rx="18" fill="#101925"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="33" y="47" fill="#fafafa" font-size="24" font-weight="600">Operação Cidade Limpa</text>
+<path d="M45 92H624" stroke="#48576c" stroke-width="2"/><g transform="translate(34 0)">
+  <circle cx="14" cy="92" r="17" fill="#82e0b0"/>
+  <text x="14" y="98" text-anchor="middle" font-size="16" font-weight="bold" fill="#101925">1</text>
+  <text x="0" y="146" fill="#82e0b0" font-weight="bold" font-size="23">Explorar</text>
+  <text x="0" y="178" fill="#e0e8f4" font-size="19">Percorra a cidade</text></g><g transform="translate(319 0)">
+  <circle cx="14" cy="92" r="17" fill="#82e0b0"/>
+  <text x="14" y="98" text-anchor="middle" font-size="16" font-weight="bold" fill="#101925">2</text>
+  <text x="0" y="146" fill="#82e0b0" font-weight="bold" font-size="23">Coletar</text>
+  <text x="0" y="178" fill="#e0e8f4" font-size="19">Recolha os resíduos</text></g><g transform="translate(604 0)">
+  <circle cx="14" cy="92" r="17" fill="#82e0b0"/>
+  <text x="14" y="98" text-anchor="middle" font-size="16" font-weight="bold" fill="#101925">3</text>
+  <text x="0" y="146" fill="#82e0b0" font-weight="bold" font-size="23">Desviar</text>
+  <text x="0" y="178" fill="#e0e8f4" font-size="19">Evite o Poluidor</text></g></g></svg>
